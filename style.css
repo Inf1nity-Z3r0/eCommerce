@@ -1,0 +1,51 @@
+/* 
+pallette
+
+    primary: #8144EB
+    dark: #241342
+    secondary: #6B38C2
+    quadernary: #3E2170
+*/
+:root {
+  --primary-color: #8144eb;
+  --secondary-color: #6b38c2;
+  --quadernary-color: #3e2170;
+  --dark-color: #09050f;
+  --font-size-base: 16px;
+  --font-size-large: 24px;
+}
+
+.dark-bg {
+  background-color: var(--dark-color);
+  color: var(--primary-color);
+}
+
+.dark-gradient-bg {
+  background-image: linear-gradient(var(--dark-color), var(--quadernary-color));
+  color: var(--primary-color);
+}
+
+#hero-content {
+  text-align: center;
+}
+
+#hero-heading {
+  position: relative;
+  z-index: 1;
+  padding-top: 50px;
+  font-size: 90px;
+  line-height: 80px;
+}
+
+#hero-image {
+  position: relative;
+  z-index: 0;
+  width: 100%;
+  margin-top: -120px;
+}
+
+#hero-paragraph-div {
+  display: inline-block;
+  align-self: flex-end;
+  padding-bottom: 30px;
+}
